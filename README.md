@@ -8,12 +8,12 @@ Two of the sources are under the Open Database License, which asks that a databa
 
 ## Downloads
 
-Publication `2026-10-10`:
+Publication `2026-12-24`:
 
 | File | Contents | Version | Size | SHA-256 |
 | --- | --- | --- | --- | --- |
-| [`assets/data/geo.db`](https://github.com/OusamaJamalEddin/unsana-geodata/raw/2026-10-10/assets/data/geo.db) | Country, territory and timezone boundaries, and reviewed areas | `tbb-2025c-cgaz-2024-04-20`, build revision 1 | 7,032,832 bytes | `206f75bc510098452667e007541c3b9bbaab88664f432608b2e93ba7fc715c54` |
-| [`assets/data/city_boundaries.db`](https://github.com/OusamaJamalEddin/unsana-geodata/raw/2026-10-10/assets/data/city_boundaries.db) | Administrative areas that each stand for one city | `overture-divisions-2026-09-23.1`, build revision 3 | 16,150,528 bytes | `46096e620a366dc9bd5b24cf815a77d08038ef7c126d7d905581d396bd292f94` |
+| [`assets/data/geo.db`](https://github.com/OusamaJamalEddin/unsana-geodata/raw/2026-12-24/assets/data/geo.db) | Country, territory and timezone boundaries, and reviewed areas | `tbb-2025c-cgaz-2024-04-20`, build revision 1 | 7,032,832 bytes | `206f75bc510098452667e007541c3b9bbaab88664f432608b2e93ba7fc715c54` |
+| [`assets/data/city_boundaries.db`](https://github.com/OusamaJamalEddin/unsana-geodata/raw/2026-12-24/assets/data/city_boundaries.db) | Administrative areas that each stand for one city | `overture-divisions-2026-09-23.1`, build revision 4 | 16,150,528 bytes | `5506c18b11b6fbf60ea74775494088019e6da97a7e4dd98f9422018b0421fefc` |
 
 The links give the files themselves. The files are stored with Git LFS: a clone made without Git LFS holds small pointer files in their place. Install Git LFS and run `git lfs pull`, or use the links.
 
@@ -67,7 +67,7 @@ Paths are the same as in the app's repository, so the scripts run unchanged. The
 Some inputs come from GeoNames, which publishes its files without versions and changes them daily, so they cannot be downloaded again as they were:
 
 - `build/datasets/geonames/countryInfo.txt`, retrieved 2026-09-23, SHA-256 `93bafc525813f22e4711ff9ed6d626343094ce48c26388dc7c49189b3d7d5512`. `build_geo.py` reads it.
-- `assets/data/cities.db`, the app's city list, version `geonames-2026-09-23`, SHA-256 `5e7c750dbc8a9ec4f914ebf2cb7fa8b224fd0d1b1af6bcf9b5e6e67022ace610`, and its entry in the app's `assets/data/datasets.json`. `build_city_boundaries.py` reads them.
+- `assets/data/cities.db`, the app's city list, version `geonames-2026-09-23`, SHA-256 `5b67ec41e4c61e94a1abf2a501762964b70fbd161793ee3c13c90669c175217c`, and its entry in the app's `assets/data/datasets.json`. `build_city_boundaries.py` reads them.
 
 They are not published here yet. Until they are, the datasets can be downloaded, read and checked from this repository, but not rebuilt from it alone.
 
